@@ -9,12 +9,12 @@ explaining an ordinary 2026 household object to future archaeologists.
 
 ## The placard
 
-> Remote control, 2026: a palm-sized plastic slab with forty-two buttons, of
+> Remote control, 2026: a palm-sized plastic slab of forty-two buttons, of
 > which its owners pressed only five, used from the sofa to command the moving
-> pictures on the wall, its missing battery cover traditionally held in place
-> by a rubber band.
+> pictures on the wall, its missing battery cover held in place by a rubber
+> band and its resting place the gap between the cushions.
 
-245 characters, one sentence, deadpan curatorial voice throughout.
+280 characters, one sentence, deadpan curatorial voice throughout.
 
 ## How it works
 

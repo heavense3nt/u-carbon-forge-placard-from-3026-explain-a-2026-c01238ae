@@ -9,10 +9,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const PLACARD =
-  "Remote control, 2026: a palm-sized plastic slab with forty-two buttons, " +
+  "Remote control, 2026: a palm-sized plastic slab of forty-two buttons, " +
   "of which its owners pressed only five, used from the sofa to command " +
-  "the moving pictures on the wall, its missing battery cover traditionally " +
-  "held in place by a rubber band.";
+  "the moving pictures on the wall, its missing battery cover held in " +
+  "place by a rubber band and its resting place the gap between the cushions.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
